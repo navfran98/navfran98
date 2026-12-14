@@ -1,5 +1,5 @@
 # 👋 Hi, I’m Franco Navarro
-- 💻 I’m currently studying Software Engineering at [ITBA](https://www.itba.edu.ar) (Mid 2024)
+- 💻 Software Engineering at [ITBA](https://www.itba.edu.ar) (Mid 2024)
 - **Information Technology Analyst** associate's degree at [ITBA](https://www.itba.edu.ar)
 - 📫 How to reach me: 
     - Email => franco.nava@outlook.es
